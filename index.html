@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#fff4bd">
+<title>Даша — это отдельный вайб 💛</title>
+<style>
+:root{--yellow:#ffd84f;--gold:#eab82c;--cream:#fffaf0;--ink:#493b20;--muted:#85754f;--white:#fffefa}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:hidden}
+a{color:inherit}.top{position:sticky;top:0;z-index:10;background:#fffaf0eF;backdrop-filter:blur(12px);border-bottom:1px solid #f3e5b7}
+.nav{max-width:1000px;margin:auto;padding:12px 16px;display:flex;align-items:center;justify-content:space-between;gap:12px}.brand{font-weight:900;letter-spacing:.04em}.nav a{text-decoration:none;font-size:13px;color:#786333;margin-left:12px;white-space:nowrap}
+.hero{min-height:88svh;display:grid;place-items:center;text-align:center;padding:55px 18px;background:radial-gradient(circle at 15% 20%,#fff 0 3%,transparent 3.3%),radial-gradient(circle at 86% 70%,#fff 0 4%,transparent 4.3%),linear-gradient(140deg,#fff9df,#ffe78b 58%,#fff4ce);position:relative}
+.hero-inner{max-width:700px}.tag{display:inline-block;padding:8px 14px;border:1px solid #e8ca62;border-radius:999px;background:#fff9df;font-size:12px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:#8b6a14}
+h1{font:600 clamp(48px,12vw,94px)/.98 Georgia,serif;color:#654c13;margin:22px 0 14px}.hero p{font-size:clamp(16px,3.5vw,20px);line-height:1.7;color:#705c2c;max-width:560px;margin:0 auto 27px}
+.btn{display:inline-block;border:0;border-radius:999px;background:var(--yellow);color:#503c0b;padding:14px 23px;font-weight:850;text-decoration:none;box-shadow:0 5px 0 #e7b82d;cursor:pointer}.btn:active{transform:translateY(3px);box-shadow:0 2px 0 #e7b82d}
+section{padding:74px 18px;scroll-margin-top:65px}.wrap{max-width:940px;margin:auto}.section-head{text-align:center;margin-bottom:28px}.kicker{font-size:11px;text-transform:uppercase;letter-spacing:.16em;color:#ad861e;font-weight:850}h2{font:600 clamp(30px,7vw,47px)/1.1 Georgia,serif;color:#6a5118;margin:10px 0 12px}.sub{color:var(--muted);line-height:1.7;max-width:620px;margin:auto}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px}.tile{background:var(--white);border:1px solid #f1e5c4;border-radius:24px;padding:23px;box-shadow:0 9px 30px #80601a0c}.tile .emoji{font-size:29px}.tile h3{font:600 22px Georgia,serif;color:#725516;margin:10px 0 8px}.tile p{color:#7c6d4b;line-height:1.7;margin:0;font-size:15px}
+.highlight{background:linear-gradient(135deg,#fff0a9,#fff8dc)}.quote{font:italic 25px/1.5 Georgia,serif;color:#705516;text-align:center;max-width:720px;margin:auto}
+.list{display:grid;gap:12px;max-width:700px;margin:auto}.reason{background:white;border-radius:18px;padding:17px 20px;border:1px solid #f2e8ca;display:flex;gap:13px;align-items:flex-start}.reason b{color:#6e5315}.reason span{color:#776844;line-height:1.6}
+.letter{max-width:720px;margin:auto;background:#fff;border:1px solid #f0e2b9;border-radius:28px;padding:clamp(24px,6vw,45px);box-shadow:0 14px 40px #80601a12}.letter p{line-height:1.9;color:#706344;font-size:16px}.letter .sign{font:italic 23px Georgia,serif;color:#8a6818;text-align:right}
+.surprise{display:block;margin:22px auto 0;background:#fff7d7;border:1px solid #e8cf79;border-radius:16px;padding:14px 18px;color:#765b17;font-weight:800;cursor:pointer}.hidden{display:none;text-align:center;color:#86651a;line-height:1.8;margin-top:18px}
+footer{text-align:center;padding:32px 15px 90px;color:#9a8754;font-size:13px}
+.music{position:fixed;right:14px;bottom:14px;z-index:20;border:1px solid #e9d27d;background:#fffdf3;color:#735713;border-radius:999px;padding:12px 16px;box-shadow:0 5px 20px #80601a20;font-weight:800;display:none}
+.spark{position:fixed;top:-30px;z-index:30;pointer-events:none;animation:fall linear forwards}
+@keyframes fall{to{transform:translateY(110svh) rotate(320deg);opacity:0}}
+@media(max-width:650px){.nav{align-items:flex-start;flex-direction:column;gap:5px}.navlinks{display:flex;max-width:100%;overflow-x:auto;padding-bottom:3px}.nav a{margin:0 14px 0 0}.grid{grid-template-columns:1fr}.hero{min-height:82svh}section{padding:58px 16px}.tile{padding:20px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<header class="top"><nav class="nav"><div class="brand">DASHA <span aria-hidden="true">💛</span></div><div class="navlinks"><a href="#about">О Даше</a><a href="#beauty">Красота</a><a href="#vibe">Её вайб</a><a href="#reasons">Почему она особенная</a><a href="#letter">Послание</a></div></nav></header>
+<main>
+<section class="hero" id="home"><div class="hero-inner">
+<div class="tag">небольшая страничка для Даши</div>
+<h1>Даша,<br>это для тебя 💛</h1>
+<p>Сделал эту страничку специально для тебя. Здесь твой любимый жёлтый цвет, немного приятных слов и наша песня.</p>
+<button class="btn" id="start">Посмотреть сайт</button>
+</div></section>
+<section id="about"><div class="wrap"><div class="section-head"><div class="kicker">01 / немного о тебе</div><h2>Немного о тебе</h2><p class="sub">Несколько слов о тебе, которые хочется сказать не только по праздникам.</p></div>
+<div class="grid">
+<article class="tile"><div class="emoji">🌟</div><h3>Ты особенная</h3><p>У тебя свой характер, свои мысли и свой взгляд на вещи. Именно это делает тебя тобой.</p></article>
+<article class="tile"><div class="emoji">💛</div><h3>Ты заслуживаешь лучшего</h3><p>Побольше радостных моментов, искренних людей рядом и дней, которые хочется вспоминать.</p></article>
+<article class="tile"><div class="emoji">🫶</div><h3>С тобой хорошо</h3><p>Ты тот человек, которому хочется сказать что-нибудь хорошее просто так, без особого повода.</p></article>
+<article class="tile"><div class="emoji">☀️</div><h3>Твой любимый цвет</h3><p>Потому что он яркий, тёплый и заметный. Примерно как твоё присутствие в жизни окружающих.</p></article>
+</div></div></section>
+<section id="beauty" class="highlight"><div class="wrap"><div class="section-head"><div class="kicker">02 / без лишних споров</div><h2>Даша, ты очень красивая</h2></div><p class="quote">«Красота — это не только внешность. Это ещё и то, как человек смеётся, говорит, мечтает и остаётся собой».</p><p class="sub" style="text-align:center;margin-top:20px">И это не просто комплимент — я действительно так считаю. 💛</p></div></section>
+<section id="vibe"><div class="wrap"><div class="section-head"><div class="kicker">03 / твоя атмосфера</div><h2>То, что в тебе нравится</h2><p class="sub">Несколько качеств, которые делают тебя особенной.</p></div>
+<div class="grid">
+<article class="tile"><div class="emoji">🌼</div><h3>Со своим характером</h3><p>Не нужно подстраиваться под других. Оставайся собой.</p></article>
+<article class="tile"><div class="emoji">🎀</div><h3>Настоящая</h3><p>У тебя есть свои особенности, и в этом вся прелесть.</p></article>
+<article class="tile"><div class="emoji">✨</div><h3>Красивая</h3><p>Надеюсь, ты сама чаще будешь замечать, какая ты красивая.</p></article>
+<article class="tile"><div class="emoji">💫</div><h3>Настоящая</h3><p>Оставайся собой. Именно такой ты и ценна.</p></article>
+</div></div></section>
+<section id="reasons" class="highlight"><div class="wrap"><div class="section-head"><div class="kicker">04 / список можно продолжать бесконечно</div><h2>За что тебя ценят</h2></div>
+<div class="list">
+<div class="reason"><b>01.</b><span>Потому что ты — это ты, и другой такой нет.</span></div>
+<div class="reason"><b>02.</b><span>За твою улыбку и моменты, когда с тобой просто хорошо.</span></div>
+<div class="reason"><b>03.</b><span>Потому что ты заслуживаешь уважения, заботы и добрых слов.</span></div>
+<div class="reason"><b>04.</b><span>За твои привычки, шутки и маленькие детали, из которых складывается твой характер.</span></div>
+<div class="reason"><b>05.</b><span>Потому что ты важна, и мне захотелось сделать для тебя этот сайт.</span></div>
+</div></div></section>
+<section id="letter"><div class="wrap"><div class="section-head"><div class="kicker">05 / лично тебе</div><h2>Пару слов от меня</h2></div>
+<div class="letter"><p>Даша, хочу, чтобы ты знала: ты очень красивая, добрая и интересная. Не сравнивай себя с другими и не пытайся быть кем-то ещё — оставайся собой.</p><p>Ты правда очень красивая, и я надеюсь, что впереди у тебя будет много хороших дней, приятных событий и исполнения желаний.</p><p>И даже если день не задался, не забывай, что ты замечательный человек. 💛</p><div class="sign">Для Даши, с теплом 💛</div></div>
+<button class="surprise" id="surprise">И ещё один маленький секрет… 🌷</button><div class="hidden" id="secret">Даша, спасибо, что ты есть. Надеюсь, эта страничка хотя бы немного подняла тебе настроение. 💛</div>
+</div></section>
+</main>
+<footer>сделано для Даши 💛</footer>
+<button class="music" id="music" type="button">♫ Включить музыку</button>
+<audio id="song" src="girls.m4a" preload="auto" loop playsinline></audio>
+<script>
+const song=document.getElementById('song'),music=document.getElementById('music');
+async function play(){try{await song.play();music.textContent='♫ Музыка играет';}catch(e){music.textContent='♫ Нажми, чтобы включить';}music.style.display='block';}
+document.getElementById('start').addEventListener('click',()=>{play();confetti();document.getElementById('about').scrollIntoView({behavior:'smooth'});});
+music.addEventListener('click',async()=>{if(song.paused){await play()}else{song.pause();music.textContent='♫ Музыка на паузе'}});
+document.getElementById('surprise').addEventListener('click',()=>{const s=document.getElementById('secret');s.classList.toggle('hidden');s.style.display=s.style.display==='block'?'none':'block';confetti();});
+function confetti(){const icons=['💛','✨','🌼','💫','🌷'];for(let i=0;i<18;i++){const e=document.createElement('span');e.className='spark';e.textContent=icons[Math.floor(Math.random()*icons.length)];e.style.left=Math.random()*100+'vw';e.style.animationDuration=(3+Math.random()*3)+'s';e.style.fontSize=(16+Math.random()*12)+'px';document.body.appendChild(e);setTimeout(()=>e.remove(),6500)}}
+</script>
+</body></html>
